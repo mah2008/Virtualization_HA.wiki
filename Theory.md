@@ -1,5 +1,3 @@
-## Theory
-
 Hypervisor
 
 Hardware Virtual Machine (HVM)
