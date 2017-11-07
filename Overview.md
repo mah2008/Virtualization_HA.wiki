@@ -330,4 +330,4 @@ Terms and Utilities:
     o2image
     CephFS
     GlusterFS
-AFS
+    AFS
