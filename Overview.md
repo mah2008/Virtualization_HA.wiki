@@ -3,7 +3,8 @@
     High Availability Cluster Storage
 
 Topic 330: Virtualization
-330.1 Virtualization Concepts and Theory
+
+# 330.1 Virtualization Concepts and Theory
 
 Weight: 8
 
@@ -31,7 +32,7 @@ The following is a partial list of the used files, terms and utilities:
     IaaS, PaaS, SaaS
 
  
-330.2 Xen
+# 330.2 Xen
 
 Weight: 9
 
@@ -60,7 +61,7 @@ Terms and Utilities:
     xentop
 
  
-330.3 KVM
+# 330.3 KVM
 
 Weight: 9
 
@@ -84,7 +85,7 @@ Terms and Utilities:
     qemu-img
 
  
-330.4 Other Virtualization Solutions
+# 330.4 Other Virtualization Solutions
 
 Weight: 3
 
@@ -106,7 +107,7 @@ Terms and Utilities:
     vagrant
 
  
-330.5 Libvirt and Related Tools
+# 330.5 Libvirt and Related Tools
 
 Weight: 5
 
@@ -126,7 +127,7 @@ Terms and Utilities:
     oVirt
 
  
-330.6 Cloud Management Tools
+# 330.6 Cloud Management Tools
 
 Weight: 2
 
@@ -145,7 +146,7 @@ Terms and Utilities:
     OpenNebula
 
 Topic 334: High Availability Cluster Management
-334.1 High Availability Concepts and Theory
+# 334.1 High Availability Concepts and Theory
 
 Weight: 5
 
@@ -178,7 +179,7 @@ Terms and Utilities:
     Session handling
 
  
-334.2 Load Balanced Clusters
+# 334.2 Load Balanced Clusters
 
 Weight: 6
 
@@ -208,7 +209,7 @@ Terms and Utilities:
     ACLs
 
  
-334.3 Failover Clusters
+# 334.3 Failover Clusters
 
 Weight: 6
 
@@ -247,7 +248,7 @@ Terms and Utilities:
     stonith_admin
 
  
-334.4 High Availability in Enterprise Linux Distributions
+# 334.4 High Availability in Enterprise Linux Distributions
 
 Weight: 1
 
@@ -297,7 +298,7 @@ Terms and Utilities:
     vgchange, vgs
 
  
-335.2 Clustered File Systems
+# 335.2 Clustered File Systems
 
 Weight: 3
 
